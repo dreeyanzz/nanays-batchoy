@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nanay's Batchoy &amp; Canton Toppings — Mandaue City, Cebu</title>
+  <meta name="description" content="Mandaue's late-night comfort food legend. Steaming pork batchoy and loaded bulalo canton toppings on C.M. Cabahug St., open daily 3:00 PM – 5:00 AM." />
+
+  <!-- Google Fonts: Chakra Petch (PP Supply Sans-inspired boxy display), Open Sans (body), Space Mono (utility/codes) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 1. Top Black Marquee / Ticker Bar (XFF Signature) -->
+  <div class="top-ticker">
+    <div class="top-ticker__track">
+      <span>HOT BROTH ALL NIGHT</span>
+      <span class="ticker-sep">::</span>
+      <span id="live-status-text">OPEN DAILY 3PM – 5AM</span>
+      <span class="ticker-sep">::</span>
+      <span>NO CHICHARON = NOT AS GOOD</span>
+      <span class="ticker-sep">::</span>
+      <span>C.M. CABAHUG ST., MANDAUE CITY</span>
+      <span class="ticker-sep">::</span>
+      <span>HOT BROTH ALL NIGHT</span>
+      <span class="ticker-sep">::</span>
+      <span>NO CHICHARON = NOT AS GOOD</span>
+    </div>
+  </div>
+
+  <!-- 2. Header: Stamped Seal Logo + Bold Nav Links -->
+  <header class="site-header">
+    <div class="container header__inner">
+      <a href="#top" class="brand" aria-label="Nanay's Batchoy & Canton Toppings Home">
+        <div class="brand__seal" aria-hidden="true">
+          <span>NA</span>
+          <span>NAY</span>
+        </div>
+        <div class="brand__stack">
+          <span>NANAY'S</span>
+          <span>BATCHOY &amp;</span>
+          <span>CANTON</span>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Primary Navigation">
+        <a href="#menu" class="nav__link">Menu</a>
+        <a href="#story" class="nav__link">Our Story</a>
+        <a href="#pairings" class="nav__link">Late-Night Combos</a>
+        <a href="#visit" class="nav__link">Location</a>
+        <a href="tel:+639214640645" class="nav__link">Call Ahead</a>
+        <a href="https://maps.app.goo.gl/7HSpYN5EAFhBVr2J7" target="_blank" rel="noopener noreferrer" class="nav__link nav__link--accent">Get Directions!</a>
+      </nav>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="#menu" class="mobile-nav__link">Menu</a>
+      <a href="#story" class="mobile-nav__link">Our Story</a>
+      <a href="#pairings" class="mobile-nav__link">Late-Night Combos</a>
+      <a href="#visit" class="mobile-nav__link">Location &amp; Hours</a>
+      <a href="https://maps.app.goo.gl/7HSpYN5EAFhBVr2J7" target="_blank" rel="noopener noreferrer" class="btn-yellow btn-yellow--flat">Get Directions</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 3. XFF-Style Tactile Collage + Red Cafeteria Tray Hero -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <!-- Left: Taped Vertical Storefront Photo -->
+        <div class="hero__col-left">
+          <div class="taped-photo taped-photo--tall">
+            <span class="tape tape--top" aria-hidden="true"></span>
+            <img
+              src="assets/counter-prep.jpg"
+              alt="Bowls of canton and shredded cabbage being prepped at Nanay's counter in Mandaue"
+            />
+          </div>
+        </div>
+
+        <!-- Center: Boxy Display Title + Tilted Yellow Buttons + Taped Food Photo -->
+        <div class="hero__col-center">
+          <p class="hero__kicker">INIT PA, LAMI PA · MANDAUE</p>
+          <h1 class="hero__title">THE NANAY'S<br />CLASSICS</h1>
+
+          <div class="hero__buttons">
+            <a href="#story" class="btn-yellow btn-yellow--tilt-left">Our Story</a>
+            <a href="#menu" class="btn-yellow btn-yellow--tilt-right">See Menu</a>
+          </div>
+
+          <div class="taped-photo taped-photo--wide">
+            <span class="tape tape--top" aria-hidden="true"></span>
+            <img
+              src="assets/canton-pair.jpg"
+              alt="Two bowls of Nanay's Canton Toppings with eggs on the iconic green table"
+            />
+          </div>
+        </div>
+
+        <!-- Right: Iconic Bright Red Plastic Diner Tray with Taped Dish Cards -->
+        <div class="hero__col-right">
+          <div class="diner-tray">
+            <div class="diner-tray__inner">
+              <a href="#menu" class="tray-card">
+                <div class="tray-card__media">
+                  <span class="code-square">B1</span>
+                  <img src="assets/batchoy-bowl.jpg" alt="Special Batchoy bowl" />
+                </div>
+                <div class="tray-card__info">
+                  <span class="tray-card__sub">Hot Pork Broth · ₱95</span>
+                  <strong class="tray-card__name">Special Batchoy with Egg &amp; Chicharon</strong>
+                </div>
+              </a>
+
+              <a href="#menu" class="tray-card">
+                <div class="tray-card__media">
+                  <span class="code-square">C1</span>
+                  <img src="assets/canton-egg.jpg" alt="Bulalo Canton Toppings" />
+                </div>
+                <div class="tray-card__info">
+                  <span class="tray-card__sub">Mandaue Icon · ₱115</span>
+                  <strong class="tray-card__name">Bulalo Canton Toppings + Egg</strong>
+                </div>
+              </a>
+
+              <a href="#menu" class="tray-card">
+                <div class="tray-card__media">
+                  <span class="code-square">B4</span>
+                  <img src="assets/barkada-spread.jpg" alt="Batchoy & Canton Barkada Spread" />
+                </div>
+                <div class="tray-card__info">
+                  <span class="tray-card__sub">2AM Favorite · ₱110</span>
+                  <strong class="tray-card__name">Special Batchoy + Puso / Siomai</strong>
+                </div>
+              </a>
+
+              <a href="#menu" class="tray-card">
+                <div class="tray-card__media">
+                  <span class="code-square">C2</span>
+                  <img src="assets/canton-overhead.jpg" alt="Double Canton + Bulalo" />
+                </div>
+                <div class="tray-card__info">
+                  <span class="tray-card__sub">Heavy Meal · ₱145</span>
+                  <strong class="tray-card__name">Double Canton Loaded with Bulalo</strong>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Red Word-of-Mouth / Local Press Band with Wavy Borders -->
+    <section class="band-red">
+      <div class="wave wave--top-cream" aria-hidden="true"></div>
+      <div class="container press-grid">
+        <div class="press-col">
+          <h3 class="press-col__brand">IT PARK<br />NIGHT SHIFT</h3>
+          <p>“When your shift ends at 2 AM and you need real hot soup—not fast food—everyone ends up at Nanay's.”</p>
+        </div>
+        <div class="press-col">
+          <h3 class="press-col__brand">MANDAUE<br />REGULARS</h3>
+          <p>“The Bulalo Canton with coleslaw sounds wild until your first bite. Instant comfort food legend on C.M. Cabahug.”</p>
+        </div>
+        <div class="press-col">
+          <h3 class="press-col__brand">UCLM<br />STUDENTS</h3>
+          <p>“Budget-friendly, super filling, and always steaming hot after late-night thesis sprints.”</p>
+        </div>
+        <div class="press-col">
+          <h3 class="press-col__brand">CEBU<br />FOODIES</h3>
+          <p>“No fancy decor, no gimmicks—just rich garlicky broth, crushed chicharon, and honest cooking until 5 AM.”</p>
+        </div>
+      </div>
+      <div class="wave wave--bottom-cream" aria-hidden="true"></div>
+    </section>
+
+    <!-- 5. Oversized Editorial Quote Section (XFF Signature) -->
+    <section class="section-quote">
+      <div class="container quote-hero">
+        <span class="quote-mark quote-mark--open" aria-hidden="true">“</span>
+        <blockquote class="quote-hero__text">
+          WOULD I PREFER TO EAT AT A FANCY HOTEL BUFFET OR THIS AT 2 IN THE MORNING?<br />
+          YEAH, I'D PREFER TO EAT HERE.
+        </blockquote>
+        <span class="quote-mark quote-mark--close" aria-hidden="true">”</span>
+        <p class="quote-hero__author">— Every Mandaue Night-Shift Regular</p>
+      </div>
+    </section>
+
+    <!-- 6. Dark Charcoal Story Section with Wavy Borders -->
+    <section id="story" class="band-dark">
+      <div class="wave wave--top-cream-to-dark" aria-hidden="true"></div>
+      <div class="container story__grid">
+        <div class="story__content">
+          <h2 class="heading-display heading-display--cream">GET TO KNOW US</h2>
+          <p class="story__lead">
+            When most kitchens in Cebu turn off their stoves at 9 PM, Nanay's is just getting started. Right along C.M. Cabahug Street in Mandaue, we keep our broth pot rolling from 3 in the afternoon until 5 in the morning.
+          </p>
+          <p class="story__body">
+            <strong>The Batchoy:</strong> Slow-simmered pork broth, springy miki noodles, tender slices, toasted garlic, and a mountain of crunchy chicharon.
+          </p>
+          <p class="story__body">
+            <strong>The Canton Toppings:</strong> Our neighborhood claim to fame—savory canton loaded with shredded bulalo beef and cooled down with crisp house coleslaw.
+          </p>
+          <p class="story__italic">
+            No frills, no reservations—just hot bowls for everyone still awake in Mandaue.
+          </p>
+          <a href="#visit" class="btn-yellow btn-yellow--flat">Find us tonight →</a>
+        </div>
+
+        <div class="story__media">
+          <div class="taped-photo taped-photo--story">
+            <img src="assets/storefront-night.jpg" alt="Nanay Tessie's Batchoy and Canton Toppings lit up at night with diners in Mandaue" />
+          </div>
+        </div>
+      </div>
+      <div class="wave wave--bottom-dark-to-cream" aria-hidden="true"></div>
+    </section>
+
+    <!-- 7. Our Most Popular Dishes — Exact XFF Grid Menu -->
+    <section id="menu" class="section-menu">
+      <div class="container">
+        <div class="menu-header">
+          <h2 class="heading-display">OUR MOST POPULAR DISHES</h2>
+          <p class="menu-header__sub">MANDAUE RECIPES SO GOOD, THEY'RE FAMOUS</p>
+          <p class="menu-header__desc">
+            Every bowl is made hot to order. Tap <strong>+ Note</strong> on any dish to build a quick group order list for your barkada or pickup call.
+          </p>
+
+          <div class="menu-filters" role="tablist" aria-label="Menu Categories">
+            <button class="filter-pill is-active" data-filter="all" role="tab" aria-selected="true">All Dishes</button>
+            <button class="filter-pill" data-filter="batchoy" role="tab" aria-selected="false">Batchoy</button>
+            <button class="filter-pill" data-filter="canton" role="tab" aria-selected="false">Canton Toppings</button>
+            <button class="filter-pill" data-filter="addons" role="tab" aria-selected="false">Add-Ons &amp; Drinks</button>
+          </div>
+        </div>
+
+        <div class="dish-grid" id="menu-board">
+          <!-- B1 -->
+          <article class="dish-card menu-item" data-category="batchoy" data-code="B1" data-name="Special Batchoy" data-price="95">
+            <div class="dish-card__top">
+              <span class="code-square">B1</span>
+              <img src="assets/batchoy-bowl.jpg" alt="Special Batchoy" class="dish-card__img" loading="lazy" />
+            </div>
+            <div class="dish-card__body">
+              <div class="dish-card__meta">
+                <span class="dish-card__cat">Hot Broth · Best Seller</span>
+                <span class="dish-card__price">₱95</span>
+              </div>
+              <h3 class="dish-card__title">Special Batchoy</h3>
+              <p class="dish-card__desc">Miki noodles, rich pork broth, sliced pork, liver, crushed chicharon, toasted garlic, and egg.</p>
+              <button class="note-btn add-btn" type="button">+ Note</button>
+            </div>
+          </article>
+
+          <!-- C1 -->
+          <article class="dish-card menu-item" data-category="canton" data-code="C1" data-name="Bulalo Canton Toppings" data-price="115">
+            <div class="dish-card__top">
+              <span class="code-square">C1</span>
+              <img src="assets/canton-egg.jpg" alt="Bulalo Canton Toppings" class="dish-card__img" loading="lazy" />
+            </div>
+            <div class="dish-card__body">
+              <div class="dish-card__meta">
+                <span class="dish-card__cat">Signature · Mandaue Icon</span>
+                <span class="dish-card__price">₱115</span>
+              </div>
+              <h3 class="dish-card__title">Bulalo Canton Toppings</h3>
+              <p class="dish-card__desc">Savory canton piled high with shredded bulalo beef, ground chicharon, house coleslaw, and egg.</p>
+              <button class="note-btn add-btn" type="button">+ Note</button>
+            </div>
+          </article>
+
+          <!-- B2 -->
+          <article class="dish-card menu-item" data-category="batchoy" data-code="B2" data-name="Super Batchoy (Double Meat)" data-price="125">
+            <div class="dish-card__top">
+              <span class="code-square">B2</span>
+              <img src="assets/barkada-spread.jpg" alt="Super Batchoy" class="dish-card__img" loading="lazy" />
+            </div>
+            <div class="dish-card__body">
+              <div class="dish-card__meta">
+                <span class="dish-card__cat">Hot Broth · Heavy</span>
+                <span class="dish-card__price">₱125</span>
+              </div>
+              <h3 class="dish-card__title">Super Batchoy</h3>
+              <p class="dish-card__desc">Extra-large bowl with double pork, double crushed chicharon, extra noodles, and egg.</p>
+              <button class="note-btn add-btn" type="button">+ Note</button>
+            </div>
+          </article>
+
+          <!-- C2 -->
+          <article class="dish-card menu-item" data-category="canton" data-code="C2" data-name="Double Canton + Bulalo" data-price="145">
+            <div class="dish-card__top">
+              <span class="code-square">C2</span>
+              <img src="assets/canton-pair.jpg" alt="Double Canton + Bulalo" class="dish-card__img" loading="lazy" />
+            </div>
+            <div class="dish-card__body">
+              <div class="dish-card__meta">
+                <span class="dish-card__cat">Canton · Loaded</span>
+                <span class="dish-card__price">₱145</span>
+              </div>
+              <h3 class="dish-card__title">Double Canton + Bulalo</h3>
+              <p class="dish-card__desc">Two servings of canton noodles buried under generous shredded bulalo, chicharon, and coleslaw.</p>
+              <button class="note-btn add-btn" type="button">+ Note</button>
+            </div>
+          </article>
+
+          <!-- B4 -->
+          <article class="dish-card menu-item" data-category="batchoy" data-code="B4" data-name="Batchoy + Puso Combo" data-price="110">
+            <div class="dish-card__top">
+              <span class="code-square">B4</span>
+              <img src="assets/hanging-puso.jpg" alt="Hanging Puso with Batchoy" class="dish-card__img" loading="lazy" />
+            </div>
+            <div class="dish-card__body">
+              <div class="dish-card__meta">
+                <span class="dish-card__cat">Hot Broth · 2AM Favorite</span>
+                <span class="dish-card__price">₱110</span>
+              </div>
+              <h3 class="dish-card__title">Batchoy + Puso Combo</h3>
+              <p class="dish-card__desc">Special Batchoy served with fresh hanging puso to soak up every last drop of broth.</p>
+              <button class="note-btn add-btn" type="button">+ Note</button>
+            </div>
+          </article>
+
+          <!-- C4 -->
+          <article class="dish-card menu-item" data-category="canton" data-code="C4" data-name="Spicy Chili-Garlic Canton" data-price="120">
+            <div class="dish-card__top">
+              <span class="code-square">C4</span>
+              <img src="assets/canton-soda.jpg" alt="Canton Toppings with soda" class="dish-card__img" loading="lazy" />
+            </div>
+            <div class="dish-card__body">
+              <div class="dish-card__meta">
+                <span class="dish-card__cat">Canton · Spicy</span>
+                <span class="dish-card__price">₱120</span>
+              </div>
+              <h3 class="dish-card__title">Spicy Chili-Garlic Canton</h3>
+              <p class="dish-card__desc">Bulalo Canton tossed with house chili-garlic oil and cabbage for extra late-night heat.</p>
+              <button class="note-btn add-btn" type="button">+ Note</button>
+            </div>
+          </article>
+
+          <!-- A1 -->
+          <article class="dish-card dish-card--compact menu-item" data-category="addons" data-code="A1" data-name="Extra Crushed Chicharon" data-price="25">
+            <div class="dish-card__body">
+              <div class="dish-card__meta">
+                <span class="code-square code-square--inline">A1</span>
+                <span class="dish-card__price">₱25</span>
+              </div>
+              <h3 class="dish-card__title">Extra Crushed Chicharon</h3>
+              <p class="dish-card__desc">A generous scoop of crisp golden pork cracklings.</p>
+              <button class="note-btn add-btn" type="button">+ Note</button>
+            </div>
+          </article>
+
+          <!-- A2 -->
+          <article class="dish-card dish-card--compact menu-item" data-category="addons" data-code="A2" data-name="Steamed Puto (2 pcs)" data-price="20">
+            <div class="dish-card__body">
+              <div class="dish-card__meta">
+                <span class="code-square code-square--inline">A2</span>
+                <span class="dish-card__price">₱20</span>
+              </div>
+              <h3 class="dish-card__title">Steamed Puto (2 pcs)</h3>
+              <p class="dish-card__desc">Soft, slightly sweet rice cakes — the classic batchoy sidekick.</p>
+              <button class="note-btn add-btn" type="button">+ Note</button>
+            </div>
+          </article>
+
+          <!-- D1 -->
+          <article class="dish-card dish-card--compact menu-item" data-category="addons" data-code="D1" data-name="Ice-Cold Softdrink / Iced Tea" data-price="30">
+            <div class="dish-card__body">
+              <div class="dish-card__meta">
+                <span class="code-square code-square--inline">D1</span>
+                <span class="dish-card__price">₱30</span>
+              </div>
+              <h3 class="dish-card__title">Ice-Cold Softdrink / Iced Tea</h3>
+              <p class="dish-card__desc">Coke, Sprite, Royal, Mountain Dew, or bottled iced tea.</p>
+              <button class="note-btn add-btn" type="button">+ Note</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="menu-cta-center">
+          <a href="tel:+639214640645" class="btn-yellow btn-yellow--flat">Call Ahead: +63 921 464 0645</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Red Feature Band (XFF "Make Famous Food At Home" -> "How Regulars Order") -->
+    <section id="pairings" class="band-red band-red--tall">
+      <div class="wave wave--top-cream" aria-hidden="true"></div>
+      <div class="container">
+        <h2 class="heading-display heading-display--cream text-center">HOW REGULARS ORDER AT NANAY'S</h2>
+
+        <div class="pairings-grid">
+          <div class="pairing-col">
+            <div class="pairing-frame pairing-frame--left">
+              <img src="assets/hanging-puso.jpg" alt="Fresh hanging puso at Nanay's" loading="lazy" />
+            </div>
+            <h3 class="pairing-col__title">CHICHARON + PUSO</h3>
+            <p>Never order batchoy naked. Grab hanging puso straight from the counter and top up with extra crushed chicharon.</p>
+            <a href="#menu" class="btn-outline-white">Add B4 to Note</a>
+          </div>
+
+          <div class="pairing-col">
+            <h3 class="pairing-col__title">COLESLAW ON CANTON</h3>
+            <p>Our signature move: hot savory bulalo canton paired with crisp shredded cabbage, hard-boiled egg, and a cold soda.</p>
+            <a href="#menu" class="btn-outline-white">Check Out C1</a>
+            <div class="pairing-frame pairing-frame--right">
+              <img src="assets/canton-soda.jpg" alt="Bulalo Canton Toppings with cold soda" loading="lazy" />
+            </div>
+          </div>
+
+          <div class="pairing-col">
+            <div class="pairing-frame pairing-frame--left">
+              <img src="assets/storefront-night.jpg" alt="Late-night crowd outside Nanay Tessie's" loading="lazy" />
+            </div>
+            <h3 class="pairing-col__title">BARKADA TAKEOUT</h3>
+            <p>Sending someone on a 2 AM food run for the office? Build your group note above, copy it, and call ahead so it's packed hot.</p>
+            <a href="tel:+639214640645" class="btn-outline-white">Call +63 921 464 0645</a>
+          </div>
+        </div>
+      </div>
+      <div class="wave wave--bottom-cream" aria-hidden="true"></div>
+    </section>
+
+    <!-- 9. Find Us Section (Clean Cream Canvas + Real Map + Yellow CTA) -->
+    <section id="visit" class="section-visit">
+      <div class="container">
+        <div class="visit__grid">
+          <div class="visit__info">
+            <h2 class="heading-display">FIND US</h2>
+            <p class="visit__sub">RIGHT ON C.M. CABAHUG STREET, MANDAUE CITY</p>
+
+            <div class="info-list">
+              <div class="info-row">
+                <span class="info-label">ADDRESS</span>
+                <span class="info-value">C.M. Cabahug Street, Mandaue City, 6014 Cebu (near UCLM)</span>
+              </div>
+              <div class="info-row">
+                <span class="info-label">HOURS</span>
+                <span class="info-value">Daily · 3:00 PM – 5:00 AM</span>
+              </div>
+              <div class="info-row">
+                <span class="info-label">PHONE</span>
+                <span class="info-value"><a href="tel:+639214640645">+63 921 464 0645</a></span>
+              </div>
+              <div class="info-row">
+                <span class="info-label">DINING</span>
+                <span class="info-value">Walk-in &amp; takeout · Casual street-side seating · Peak rush 11 PM – 2 AM</span>
+              </div>
+            </div>
+
+            <div class="visit__actions">
+              <a href="https://maps.app.goo.gl/7HSpYN5EAFhBVr2J7" target="_blank" rel="noopener noreferrer" class="btn-yellow btn-yellow--flat">
+                Open in Google Maps
+              </a>
+            </div>
+          </div>
+
+          <div class="visit__map">
+            <iframe
+              title="Map showing Nanay's Batchoy & Canton Toppings on C.M. Cabahug St., Mandaue City"
+              src="https://www.google.com/maps?q=10.3251829,123.9509538&z=17&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Sticky Order Note Bar -->
+  <aside class="order-bar" id="order-bar" hidden aria-live="polite">
+    <div class="container order-bar__inner">
+      <div class="order-bar__summary">
+        <span class="code-square code-square--inline" id="order-count">0</span>
+        <span id="order-summary-text">Your order note</span>
+        <strong id="order-total">₱0</strong>
+      </div>
+      <div class="order-bar__actions">
+        <button class="btn-outline-white btn-sm" id="clear-order-btn" type="button">Clear</button>
+        <button class="btn-yellow btn-yellow--flat btn-sm" id="copy-order-btn" type="button">Copy Order List</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- 10. Dramatic Full-Bleed Black Footer + Bottom Cream Brand Bar (XFF Signature) -->
+  <footer class="site-footer">
+    <div class="wave wave--top-cream-to-black" aria-hidden="true"></div>
+    <div class="footer__banner">
+      <img src="assets/storefront-night.jpg" alt="Nanay Tessie's Batchoy and Canton Toppings at night" loading="lazy" />
+      <div class="footer__banner-fade" aria-hidden="true"></div>
+    </div>
+
+    <div class="container footer__main">
+      <div class="footer__cols">
+        <div class="footer__col">
+          <a href="#menu">Menu</a>
+          <a href="#visit">Location &amp; Hours</a>
+          <a href="tel:+639214640645">Call Ahead</a>
+        </div>
+        <div class="footer__col">
+          <a href="#story">Our Story</a>
+          <a href="#pairings">Late-Night Combos</a>
+          <a href="https://maps.app.goo.gl/7HSpYN5EAFhBVr2J7" target="_blank" rel="noopener noreferrer">Google Maps</a>
+        </div>
+      </div>
+      <p class="footer__copy">
+        C.M. CABAHUG ST., MANDAUE CITY, CEBU · OPEN DAILY 3:00 PM – 5:00 AM<br />
+        © NANAY'S BATCHOY &amp; CANTON TOPPINGS · CONCEPT LANDING PAGE
+      </p>
+    </div>
+
+    <div class="footer__bottom-bar">
+      <div class="container footer__bottom-inner">
+        <a href="#top" class="brand brand--sm">
+          <div class="brand__seal" aria-hidden="true">
+            <span>NA</span>
+            <span>NAY</span>
+          </div>
+          <div class="brand__stack">
+            <span>NANAY'S</span>
+            <span>BATCHOY &amp;</span>
+            <span>CANTON</span>
+          </div>
+        </a>
+        <div class="footer__bottom-links">
+          <a href="#menu">Menu</a>
+          <a href="#story">Our Story</a>
+          <a href="#pairings">Combos</a>
+          <a href="#visit">Location</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
