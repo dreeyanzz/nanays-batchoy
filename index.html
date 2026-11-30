@@ -14,20 +14,36 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
   <!-- 1. Top Black Marquee / Ticker Bar (XFF Signature) -->
   <div class="top-ticker">
-    <div class="top-ticker__track">
-      <span>HOT BROTH ALL NIGHT</span>
-      <span class="ticker-sep">::</span>
-      <span id="live-status-text">OPEN DAILY 3PM – 5AM</span>
-      <span class="ticker-sep">::</span>
-      <span>NO CHICHARON = NOT AS GOOD</span>
-      <span class="ticker-sep">::</span>
-      <span>C.M. CABAHUG ST., MANDAUE CITY</span>
-      <span class="ticker-sep">::</span>
-      <span>HOT BROTH ALL NIGHT</span>
-      <span class="ticker-sep">::</span>
-      <span>NO CHICHARON = NOT AS GOOD</span>
+    <div class="top-ticker__marquee">
+      <div class="top-ticker__track">
+        <span>HOT BROTH ALL NIGHT</span>
+        <span class="ticker-sep">::</span>
+        <span id="live-status-text">OPEN DAILY 3PM – 5AM</span>
+        <span class="ticker-sep">::</span>
+        <span>NO CHICHARON = NOT AS GOOD</span>
+        <span class="ticker-sep">::</span>
+        <span>C.M. CABAHUG ST., MANDAUE CITY</span>
+        <span class="ticker-sep">::</span>
+        <span>INIT PA, LAMI PA</span>
+        <span class="ticker-sep">::</span>
+      </div>
+      <div class="top-ticker__track" aria-hidden="true">
+        <span>HOT BROTH ALL NIGHT</span>
+        <span class="ticker-sep">::</span>
+        <span class="live-status-clone">OPEN DAILY 3PM – 5AM</span>
+        <span class="ticker-sep">::</span>
+        <span>NO CHICHARON = NOT AS GOOD</span>
+        <span class="ticker-sep">::</span>
+        <span>C.M. CABAHUG ST., MANDAUE CITY</span>
+        <span class="ticker-sep">::</span>
+        <span>INIT PA, LAMI PA</span>
+        <span class="ticker-sep">::</span>
+      </div>
     </div>
   </div>
 
@@ -543,6 +559,6 @@
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script type="module" src="script.js"></script>
 </body>
 </html>

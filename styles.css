@@ -66,8 +66,21 @@ a {
 }
 
 /* ==========================================================================
-   1. Top Black Marquee Bar
+   0. Scroll Progress Bar & Top Black Marquee Bar
    ========================================================================== */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--yellow);
+  transform-origin: 0% 50%;
+  transform: scaleX(0);
+  z-index: 100;
+  pointer-events: none;
+}
+
 .top-ticker {
   background: var(--black);
   color: var(--cream);
@@ -80,12 +93,32 @@ a {
   padding: 0.55rem 0;
 }
 
+.top-ticker__marquee {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: xff-marquee 26s linear infinite;
+}
+
+.top-ticker:hover .top-ticker__marquee {
+  animation-play-state: paused;
+}
+
 .top-ticker__track {
   display: flex;
   align-items: center;
-  justify-content: center;
   gap: 1.5rem;
+  padding-right: 1.5rem;
   white-space: nowrap;
+}
+
+@keyframes xff-marquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
 }
 
 .ticker-sep {
@@ -1127,5 +1160,90 @@ a {
   .info-row {
     grid-template-columns: 1fr;
     gap: 0.2rem;
+  }
+}
+
+/* ==========================================================================
+   Motion Polish & Tactile Micro-Interactions (GPU-Accelerated)
+   ========================================================================== */
+.taped-photo,
+.pairing-frame,
+.tray-card,
+.dish-card,
+.btn-yellow,
+.btn-outline-white,
+.filter-pill,
+.note-btn {
+  will-change: transform;
+}
+
+.taped-photo {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+}
+
+.taped-photo--tall:hover {
+  transform: rotate(0deg) translateY(-4px);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.2);
+}
+
+.taped-photo--wide:hover {
+  transform: rotate(0deg) translateY(-4px);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.2);
+}
+
+.taped-photo--story:hover {
+  transform: rotate(0deg) scale(1.015);
+}
+
+.tray-card img,
+.dish-card__img,
+.pairing-frame img {
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.tray-card:hover img,
+.dish-card:hover .dish-card__img,
+.pairing-frame:hover img {
+  transform: scale(1.05);
+}
+
+.pairing-frame {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.pairing-frame:hover {
+  transform: rotate(0deg) translateY(-4px);
+}
+
+.dish-card {
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.dish-card:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  z-index: 2;
+}
+
+.brand__seal {
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), background-color 0.2s ease;
+}
+
+.brand:hover .brand__seal {
+  transform: rotate(-6deg) scale(1.06);
+  background: var(--yellow);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .top-ticker__marquee {
+    animation: none;
+  }
+  .scroll-progress {
+    display: none;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
   }
 }
